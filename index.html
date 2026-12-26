@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>T2202Sheet Local — Offline CRA T2202 &amp; T619 XML Toolkit</title>
+  <meta name="description" content="Validate, split, and build CRA T2202 Tuition &amp; Enrolment Certificate T619 XML files offline in browser RAM. Check RZ accounts, SIN Luhn &amp; export bilingual PDF.">
+  <link rel="canonical" href="https://t2202.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="T2202Sheet Local — Offline CRA T2202 &amp; T619 XML Toolkit">
+  <meta property="og:description" content="Validate, split, and build CRA T2202 Tuition &amp; Enrolment Certificate T619 XML files offline in browser RAM. Check RZ accounts, SIN Luhn &amp; export bilingual PDF.">
+  <meta property="og:url" content="https://t2202.deepfundai.com/">
+  <meta property="og:image" content="https://t2202.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="T2202Sheet Local — Offline CRA T2202 &amp; T619 XML Toolkit">
+  <meta name="twitter:description" content="Validate, split, and build CRA T2202 Tuition &amp; Enrolment Certificate T619 XML files offline in browser RAM. Check RZ accounts, SIN Luhn &amp; export bilingual PDF.">
+  <meta name="twitter:image" content="https://t2202.deepfundai.com/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "T2202Sheet Local",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser (100% Client-Side)",
+    "url": "https://t2202.deepfundai.com/",
+    "image": "https://t2202.deepfundai.com/og-cover.jpg",
+    "description": "Validate, split, and build CRA T2202 Tuition & Enrolment Certificate T619 XML files offline in browser RAM. Check RZ accounts, SIN Luhn & export bilingual PDF.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b91c1c'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='monospace' font-weight='900' font-size='17' fill='%23fff'%3ET2202%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles-base.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/checkout-config.js"></script>
+  <script type="module" src="/src/app.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark">T2202</span><span>T2202Sheet <span class="brand-sub">Local · CRA XML</span></span></a>
+      <div class="topbar-actions">
+        <span class="pill pill-ok pill-desktop">Zero SIN Upload · CSP connect-src none</span>
+        <button id="openPricingBtn" type="button" class="btn">Pricing ($0 Preview)</button>
+        <button id="clearRamBtn" type="button" class="btn btn-danger">Clear RAM</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>CRA <code>T2202</code> Tuition &amp; Enrolment Certificate (<code>T619</code> XML) Offline Workbench</h1>
+        <p>Audit CRA <code>RZ</code> account consistency, third-party CPA <code>T619</code> filings, empty-tag rejections, SIN Luhn, 4-session overlap/month ceilings, and exact BigInt Summary totals inside browser RAM. <strong>NOT affiliated with, endorsed by, or certified by the Canada Revenue Agency (CRA).</strong></p>
+      </div>
+      <span class="pill pill-warn">Free Preview · Planned $29 Solo / $59 Institution</span>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="T2202Sheet Workbench Tabs">
+      <button id="tabAuditBtn" type="button" class="tab-btn active" role="tab" aria-selected="true">1. XML Auditor &amp; O/A/C Splitter</button>
+      <button id="tabBuilderBtn" type="button" class="tab-btn" role="tab" aria-selected="false">2. Form &amp; CSV Batch Builder</button>
+      <button id="tabPdfBtn" type="button" class="tab-btn" role="tab" aria-selected="false">3. Bilingual Reference PDF</button>
+    </nav>
+
+    <section id="panelAudit" role="tabpanel" aria-labelledby="tabAuditBtn">
+      <div class="card">
+        <div class="card-head">
+          <h2>Tab 1 — CRA <code>T619 + T2202</code> Pre-Flight XML Auditor &amp; Clean Splitter</h2>
+          <div class="toolbar">
+            <select id="sampleSelect" aria-label="Built-in T2202 Sample">
+              <option value="clean">Sample 1: Clean Bilingual QC Batch (2 Slips)</option>
+              <option value="cpa_mixed">Sample 2: CPA T619 + Mixed Defects (O/A, RP, Empty Tag)</option>
+              <option value="flying4">Sample 3: Flying School 4-Session + Zero-SIN Warning</option>
+            </select>
+            <button id="loadSampleBtn" type="button" class="btn">Load Sample</button>
+            <label class="btn file-label">Open .XML<input id="xmlFileInput" type="file" accept=".xml,.XML,text/xml,application/xml" class="sr-only"></label>
+            <button id="validateBtn" type="button" class="btn btn-primary">Validate XML</button>
+          </div>
+        </div>
+        <label for="xmlInput" class="sr-only">CRA T619 + T2202 XML Input</label>
+        <textarea id="xmlInput" class="code-box" spellcheck="false" placeholder="Paste CRA T619 + T2202 XML here..."></textarea>
+        <div id="auditDirtyNotice" class="notice notice-warn mt-12" hidden>
+          Input modified — all XML, CSV, and PDF exports are locked until you click <strong>Validate XML</strong>.
+        </div>
+        <div class="toolbar mt-12">
+          <button id="dlCleanOXmlBtn" type="button" class="btn btn-primary" disabled>Clean Original (O) XML</button>
+          <button id="dlCleanAXmlBtn" type="button" class="btn" disabled>Clean Amended (A) XML</button>
+          <button id="dlCleanCXmlBtn" type="button" class="btn" disabled>Clean Cancelled (C) XML</button>
+          <button id="dlRejectedXmlBtn" type="button" class="btn" disabled>Rejected XML</button>
+          <button id="dlAuditCsvBtn" type="button" class="btn" disabled>Export Audit CSV</button>
+          <label class="check-inline"><input id="revealSinToggle" type="checkbox"><span>Reveal Full SIN</span></label>
+        </div>
+      </div>
+
+      <div id="auditStatusBanner" class="notice">Ready to validate.</div>
+      <div id="auditKpis" class="kpi-grid"></div>
+      <pre id="rawXmlStrip" class="raw-strip" hidden></pre>
+
+      <div class="card">
+        <div class="card-head"><h3>T2202 Slip Summary</h3></div>
+        <div class="table-wrap">
+          <table class="stack-mobile">
+            <thead>
+              <tr><th>Slip #</th><th>Status</th><th>Student</th><th>SIN</th><th>Sessions / Mo</th><th class="num">Tuition (CAD)</th><th>School Type</th><th>PDF</th></tr>
+            </thead>
+            <tbody id="slipsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Validation Issues (Click any row to inspect XML line)</h3></div>
+        <div class="table-wrap">
+          <table class="stack-mobile">
+            <thead>
+              <tr><th>Severity</th><th>Slip #</th><th>Block / Line</th><th>Rule Code</th><th>Message</th></tr>
+            </thead>
+            <tbody id="issuesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="panelBuilder" role="tabpanel" aria-labelledby="tabBuilderBtn" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>Tab 2 — Structured Form &amp; Multi-Student CSV → CRA <code>T619 + T2202</code> XML</h2>
+          <div class="toolbar">
+            <button id="generateXmlBtn" type="button" class="btn btn-primary">Generate CRA T2202 XML</button>
+            <button id="dlBuiltXmlBtn" type="button" class="btn" disabled>Download .XML</button>
+            <button id="sendBuiltToAuditBtn" type="button" class="btn" disabled>Send to Tab 1 Auditor</button>
+          </div>
+        </div>
+        <div id="builderDirtyNotice" class="notice notice-warn" hidden>
+          Form or CSV modified — click <strong>Generate CRA T2202 XML</strong> to re-validate and unlock Download / Send to Tab 1.
+        </div>
+        <div id="builderStatusBox" class="notice">Zero silent fallback &amp; zero empty tags: blank optional fields are automatically omitted; invalid RZ accounts, bad SIN Luhn, overlapping sessions, or PT+FT &gt; 12 block generation.</div>
+        <div id="builderSourceModeBar" class="mode-bar">
+          <div class="mode-bar-info">
+            <span class="mode-bar-label">Active Generation Source:</span>
+            <span id="builderSourceModeBadge" class="pill pill-ok">Single Student Form (1 slip)</span>
+          </div>
+          <button id="useSingleFormBtn" type="button" class="btn" disabled>Use Single Student Form</button>
+        </div>
+
+        <div id="builderEnvelopeSection" data-builder-scope="envelope">
+          <h3>1. T619 Transmitter Envelope (Shared · Applies to Single Form &amp; CSV Batch)</h3>
+          <p class="field-hint">Editing Sections 1 &amp; 2 updates the shared T619 / T2202Summary envelope and never clears an imported CSV student batch.</p>
+          <div class="form-grid mt-12">
+          <div class="field"><label for="f_tx_type">T619 Account Type</label><select id="f_tx_type"><option value="bn15">bn15 (15-char CRA BN)</option><option value="bn9">bn9 (9-digit MyBA)</option><option value="trust">trust (T + 8 digits)</option><option value="nr4">nr4 (3 alpha + 6 digits)</option></select></div>
+          <div class="field"><label for="f_tx_acct">T619 Transmitter Account *</label><input id="f_tx_acct" type="text" placeholder="123456789RZ0001"></div>
+          <div class="field"><label for="f_tx_repid">T619 RepID (Optional CPA RAC)</label><input id="f_tx_repid" type="text" placeholder="Optional 1-7 chars"></div>
+          <div class="field"><label for="f_sbmt_ref">Submission Ref ID (1-8 chars)</label><input id="f_sbmt_ref" type="text" placeholder="T220226A"></div>
+
+          <div class="field"><label for="f_lang">Language (E / F) *</label><select id="f_lang"><option value="E">E — English</option><option value="F">F — French</option></select></div>
+          <div class="field"><label for="f_tx_name">Transmitter Name (max 35)</label><input id="f_tx_name" type="text"></div>
+          <div class="field"><label for="f_tx_country">Country (3-letter ISO) *</label><input id="f_tx_country" type="text" placeholder="CAN"></div>
+          <div class="field"><label for="f_cntc_nm">Contact Name (max 35) *</label><input id="f_cntc_nm" type="text"></div>
+
+          <div class="field"><label for="f_cntc_ac">Area Code (3 digits) *</label><input id="f_cntc_ac" type="text" placeholder="514"></div>
+          <div class="field"><label for="f_cntc_phn">Phone (NNN-NNNN) *</label><input id="f_cntc_phn" type="text" placeholder="555-0192"></div>
+          <div class="field"><label for="f_cntc_ext">Ext (Optional)</label><input id="f_cntc_ext" type="text" placeholder="Optional"></div>
+          <div class="field"><label for="f_cntc_email">Contact Email (Mandatory CRA IFT) *</label><input id="f_cntc_email" type="text" placeholder="registrar@example.com"></div>
+        </div>
+
+        <h3 class="mt-12">2. T2202Summary Institution &amp; Filing Metadata</h3>
+        <div class="form-grid mt-12">
+          <div class="field"><label for="f_filer_rz">Institution RZ Account (15 chars) *</label><input id="f_filer_rz" type="text" placeholder="123456789RZ0001"></div>
+          <div class="field"><label for="f_tax_year">Taxation Year (YYYY) *</label><input id="f_tax_year" type="text" placeholder="2026"></div>
+          <div class="field"><label for="f_rpt_type">Slip Report Type (O / A / C) *</label><select id="f_rpt_type"><option value="O">O — Original</option><option value="A">A — Amended</option><option value="C">C — Cancelled</option></select></div>
+          <div class="field"><label for="f_inst_postal">Institution Postal</label><input id="f_inst_postal" type="text" placeholder="H4L 3X9"></div>
+
+          <div class="field span-2"><label for="f_inst_name1">Institution Name Line 1 *</label><input id="f_inst_name1" type="text"></div>
+          <div class="field span-2"><label for="f_inst_name2">Institution Name Line 2 (Optional)</label><input id="f_inst_name2" type="text"></div>
+
+          <div class="field span-2"><label for="f_inst_addr1">Institution Street Address *</label><input id="f_inst_addr1" type="text"></div>
+          <div class="field"><label for="f_inst_city">Institution City</label><input id="f_inst_city" type="text"></div>
+          <div class="field"><label for="f_inst_prov">Prov / Country (2 / 3 chars)</label><input id="f_inst_prov" type="text" placeholder="QC"></div>
+          <input id="f_inst_country" type="hidden" value="CAN">
+          </div>
+        </div>
+
+        <div id="builderStudentSection" data-builder-scope="student">
+          <h3 class="mt-12">3. Single Student T2202Slip &amp; Study Sessions (1–4)</h3>
+          <p class="field-hint">Editing any student or session field below switches generation source to Single Student Form.</p>
+          <div class="form-grid mt-12">
+          <div class="field span-2"><label for="f_prog_name">Program / Course Name (max 100) *</label><input id="f_prog_name" type="text"></div>
+          <div class="field"><label for="f_school_type">School Type Code (1–5) *</label><select id="f_school_type"></select></div>
+          <div class="field"><label for="f_flying_code">Flying Course Code (Only if Type=5)</label><select id="f_flying_code"></select></div>
+
+          <div class="field"><label for="f_stu_fam">Student Family Name (max 20) *</label><input id="f_stu_fam" type="text"></div>
+          <div class="field"><label for="f_stu_giv">Student Given Name (max 12)</label><input id="f_stu_giv" type="text"></div>
+          <div class="field"><label for="f_stu_ini">Initial (1 letter, Optional)</label><input id="f_stu_ini" type="text"></div>
+          <div class="field"><label for="f_stu_sin">Student SIN (9 digits Luhn / 000000000) *</label><input id="f_stu_sin" type="text" placeholder="130692544"></div>
+
+          <div class="field"><label for="f_stu_nbr">Student Number (Optional, max 20)</label><input id="f_stu_nbr" type="text"></div>
+          <div class="field span-2"><label for="f_stu_addr1">Student Address Line 1 *</label><input id="f_stu_addr1" type="text"></div>
+          <div class="field"><label for="f_stu_city">Student City</label><input id="f_stu_city" type="text"></div>
+
+          <div class="field"><label for="f_stu_prov">Province / State (2 chars)</label><input id="f_stu_prov" type="text" placeholder="QC"></div>
+          <div class="field"><label for="f_stu_country">Country (3 chars)</label><input id="f_stu_country" type="text" placeholder="CAN"></div>
+          <div class="field"><label for="f_stu_postal">Postal / ZIP Code</label><input id="f_stu_postal" type="text" placeholder="H3B 1A7"></div>
+        </div>
+
+        <div class="card-head mt-12">
+          <h3>School Sessions (Up to 4 · YYMM · Zero Overlap · PT + FT &lt;= 12)</h3>
+          <div class="toolbar">
+            <button id="addSessionBtn" type="button" class="btn">+ Add Session</button>
+            <button id="removeSessionBtn" type="button" class="btn">- Remove Last</button>
+          </div>
+        </div>
+        <div id="builderSessionsHost"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Multi-Student CSV Batch Import → CRA <code>T619 + T2202</code> XML</h3>
+          <div class="toolbar">
+            <button id="loadSampleCsvBtn" type="button" class="btn">Load Sample CSV</button>
+            <label class="btn file-label">Open .CSV<input id="csvFileInput" type="file" accept=".csv,text/csv" class="sr-only"></label>
+            <button id="importCsvBatchBtn" type="button" class="btn btn-primary">Parse CSV Batch</button>
+          </div>
+        </div>
+        <label for="csvBatchInput" class="sr-only">Multi-Student T2202 CSV Input</label>
+        <textarea id="csvBatchInput" class="code-box" spellcheck="false" placeholder="Paste multi-student CSV (report_type,filer_rz,program_name,school_type,flying_code,family_name,given_name,initial,sin,student_number,addr1,city,province,country,postal,s1_start,s1_end,s1_tuition,s1_pt,s1_ft...)"></textarea>
+        <h3 class="mt-12">Generated CRA <code>T619 + T2202</code> XML Output (Read-Only · 0 Empty Tags)</h3>
+        <textarea id="builderOutputXml" class="code-box" readonly placeholder="Self-verified CRA T2202 XML appears here after clicking Generate CRA T2202 XML..."></textarea>
+      </div>
+    </section>
+
+    <section id="panelPdf" role="tabpanel" aria-labelledby="tabPdfBtn" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>Tab 3 — Bilingual EN/FR Pure-Code Vector T2202 Reference PDF (US Letter)</h2>
+          <div class="toolbar">
+            <select id="pdfSlipSelect" aria-label="Select T2202 Slip for PDF"></select>
+            <label class="check-inline"><input id="pdfRevealSinToggle" type="checkbox"><span>Unmask Full SIN in PDF</span></label>
+            <button id="dlSinglePdfBtn" type="button" class="btn btn-primary" disabled>Download Selected Slip PDF</button>
+            <button id="dlBatchPdfBtn" type="button" class="btn" disabled>Download Full Batch PDF</button>
+          </div>
+        </div>
+        <div id="pdfMetaBanner" class="notice">Validate a CRA T2202 XML file in Tab 1 to preview and export bilingual Reference PDF.</div>
+        <div id="pdfPreviewHost"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="pricingModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="pricingModalTitle">
+    <div class="modal-card">
+      <div class="card-head">
+        <h2 id="pricingModalTitle">T2202Sheet Local — Pricing &amp; Privacy</h2>
+        <button id="closePricingBtn" type="button" class="btn">Close (Esc)</button>
+      </div>
+      <div id="pricingModalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/t2202-xml-validator/">T2202 XML Validator</a>
+        <a href="/csv-to-t2202-xml/">CSV to T2202 XML</a>
+        <a href="/t2202-t619-rz-guide/">T619 &amp; RZ Account Guide</a>
+        <a href="/offline-canada-t2202-privacy/">Offline Privacy Architecture</a>
+        <a href="https://eft005.deepfundai.com/" rel="noopener">EFT005 Local (Canada CPA 005)</a>
+        <a href="https://roe.deepfundai.com/" rel="noopener">ROESheet Local (Canada ROE W-2.0)</a>
+      </div>
+      <p><strong>NOT affiliated with, endorsed by, or certified by the Canada Revenue Agency (CRA).</strong> Always validate final XML against the official CRA schema package before submitting via CRA Internet File Transfer (IFT). Reference PDF is a non-official student/audit copy only. 100% client-side browser RAM (<code>CSP connect-src 'none'</code>, 0 SIN/PII upload). Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

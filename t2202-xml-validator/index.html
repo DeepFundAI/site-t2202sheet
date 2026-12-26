@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>CRA T2202 XML Validator &amp; Splitter Offline | T2202Sheet</title>
+  <meta name="description" content="Validate CRA T619 + T2202 Tuition &amp; Enrolment Certificate XML offline in browser RAM. Catch empty tags, RP vs RZ errors, SIN Luhn &amp; session overlaps.">
+  <link rel="canonical" href="https://t2202.deepfundai.com/t2202-xml-validator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CRA T2202 XML Validator &amp; Splitter Offline | T2202Sheet">
+  <meta property="og:description" content="Validate CRA T619 + T2202 Tuition &amp; Enrolment Certificate XML offline in browser RAM. Catch empty tags, RP vs RZ errors, SIN Luhn &amp; session overlaps.">
+  <meta property="og:url" content="https://t2202.deepfundai.com/t2202-xml-validator/">
+  <meta property="og:image" content="https://t2202.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CRA T2202 XML Validator &amp; Splitter Offline | T2202Sheet">
+  <meta name="twitter:description" content="Validate CRA T619 + T2202 Tuition &amp; Enrolment Certificate XML offline in browser RAM. Catch empty tags, RP vs RZ errors, SIN Luhn &amp; session overlaps.">
+  <meta name="twitter:image" content="https://t2202.deepfundai.com/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "T2202Sheet Local — CRA T2202 XML Validator",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser (100% Client-Side)",
+    "url": "https://t2202.deepfundai.com/t2202-xml-validator/",
+    "image": "https://t2202.deepfundai.com/og-cover.jpg",
+    "description": "Validate CRA T619 + T2202 Tuition & Enrolment Certificate XML offline in browser RAM.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b91c1c'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='monospace' font-weight='900' font-size='17' fill='%23fff'%3ET2202%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles-base.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark">T2202</span><span>T2202Sheet <span class="brand-sub">Local · CRA XML</span></span></a>
+      <div class="topbar-actions">
+        <span class="pill pill-ok pill-desktop">Zero SIN Upload · CSP connect-src none</span>
+        <a class="btn btn-primary" href="/">Open Workbench</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="seo-article card">
+      <h1>Offline CRA <code>T2202</code> &amp; <code>T619</code> XML Pre-Flight Validator &amp; Clean O/A/C Splitter</h1>
+      <p>Canadian designated educational institutions filing more than 5 T2202 slips must submit electronically via CRA Internet File Transfer (IFT) before March 1. CRA rejects entire XML files over a single empty optional tag (<code>&lt;StudentNumber/&gt;</code>), an accidental payroll <code>RP</code> program code instead of <code>RZ</code>, overlapping <code>SchoolSession</code> dates, or mixed Original/Amended slips. T2202Sheet Local catches every defect in browser RAM without uploading a single student SIN.</p>
+      <div class="seo-cta">
+        <a class="btn btn-primary" href="/?sample=cpa_mixed">Try CPA + Mixed Defects Sample</a>
+        <a class="btn" href="/?sample=flying4">Inspect 4-Session Flying School Sample</a>
+      </div>
+      <h2>CRA Official XSD Checks Built Into Browser RAM</h2>
+      <ul>
+        <li><strong>Verified Against Official CRA Schemas (<code>xmlschm1-26-3</code> &amp; <code>1-27-1</code>):</strong> Enforces exact <code>&lt;Submission&gt;/&lt;T619&gt;/&lt;Return&gt;&lt;T2202&gt;/&lt;T2202Slip&gt;/&lt;T2202Summary&gt;</code> hierarchy, strict <code>&lt;xsd:sequence&gt;</code> child ordering, and 4-digit <code>YYMM</code> session dates.</li>
+        <li><strong>Zero Empty Optional Tags:</strong> Flags every <code>&lt;Tag&gt;&lt;/Tag&gt;</code> and <code>&lt;Tag/&gt;</code> as a blocking error, and strips all blank optional elements when emitting Clean XML.</li>
+        <li><strong>BigInt Exact-Cent Summary &amp; Session Reconciliation:</strong> Checks session sums, <code>PT + FT &lt;= 12</code> month caps, zero overlap across up to 4 sessions, and exact <code>TotalSlipCount</code> / <code>TotalEligibleTuitionFeeAmount</code> parity.</li>
+        <li><strong>Clean O / A / C Batch Isolation:</strong> Splits mixed files into CRA-compliant separate Original (<code>O</code>), Amended (<code>A</code>), or Cancelled (<code>C</code>) submissions with automatically recalculated summaries.</li>
+      </ul>
+      <h2>Part of the Zero-Upload Canadian Compliance Suite</h2>
+      <p>Pair T2202Sheet Local with <a href="https://eft005.deepfundai.com/" rel="noopener">EFT005 Local (Payments Canada CPA 005)</a> and <a href="https://roe.deepfundai.com/" rel="noopener">ROESheet Local (Service Canada ROE Web W-2.0)</a> for complete browser-local Canadian filing verification.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/">T2202Sheet Workbench</a>
+        <a href="/csv-to-t2202-xml/">CSV to T2202 XML</a>
+        <a href="/t2202-t619-rz-guide/">T619 &amp; RZ Account Guide</a>
+        <a href="/offline-canada-t2202-privacy/">Offline Privacy Architecture</a>
+      </div>
+      <p>NOT affiliated with, endorsed by, or certified by the Canada Revenue Agency (CRA). Always validate final XML against the official CRA schema package before submitting via CRA IFT. Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

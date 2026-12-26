@@ -1,0 +1,138 @@
+/* T2202Sheet Local — Canadian Tuition & CRA Compliance Slate + Maple Crimson Design Tokens */
+:root {
+  --bg: #0b111a;
+  --surface: #121b28;
+  --surface-2: #192536;
+  --border: #2a3c55;
+  --text: #f0f5fc;
+  --muted: #9db2cc;
+  --accent: #dc2626;
+  --accent-strong: #b91c1c;
+  --accent-soft: rgba(220, 38, 38, 0.18);
+  --link: #60a5fa;
+  --ok: #10b981;
+  --amber: #f59e0b;
+  --danger: #f43f5e;
+  --danger-bg: rgba(244, 63, 94, 0.16);
+  --ok-bg: rgba(16, 185, 129, 0.15);
+  --warn-bg: rgba(245, 158, 11, 0.16);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --radius: 10px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+button, select, input, textarea {
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+}
+
+button, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+button:hover, .btn:hover { border-color: #4b678f; background: #22334a; text-decoration: none; }
+button:disabled { opacity: 0.42; cursor: not-allowed; pointer-events: none; }
+.btn-primary { background: var(--accent-strong); border-color: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent); border-color: #ef4444; }
+.btn-danger { background: rgba(244, 63, 94, 0.2); border-color: var(--danger); color: #fecdd3; }
+.btn-danger:hover { background: rgba(244, 63, 94, 0.35); color: #fff; }
+.btn-ghost { background: transparent; border-color: var(--border); }
+
+.wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(11, 17, 26, 0.94);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 58px;
+  padding: 6px 0;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--text);
+  min-height: 44px;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.brand:hover { text-decoration: none; }
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 30px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #b91c1c, #dc2626);
+  color: #fff;
+  font-family: var(--mono);
+  font-weight: 900;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+.topbar-actions { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pill-ok { border-color: var(--ok); background: var(--ok-bg); color: #6ee7b7; }
+.pill-warn { border-color: var(--amber); background: var(--warn-bg); color: #fcd34d; }
+.pill-err { border-color: var(--danger); background: var(--danger-bg); color: #fecdd3; }

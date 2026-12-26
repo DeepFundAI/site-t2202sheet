@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>CRA T2202 RZ Account &amp; CPA T619 Filing Guide | T2202Sheet</title>
+  <meta name="description" content="Understand CRA T2202 RZ vs RP program accounts, third-party CPA firm T619 transmitter rules, school type codes 1-5, and O/A/C summary codes.">
+  <link rel="canonical" href="https://t2202.deepfundai.com/t2202-t619-rz-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CRA T2202 RZ Account &amp; CPA T619 Filing Guide | T2202Sheet">
+  <meta property="og:description" content="Understand CRA T2202 RZ vs RP program accounts, third-party CPA firm T619 transmitter rules, school type codes 1-5, and O/A/C summary codes.">
+  <meta property="og:url" content="https://t2202.deepfundai.com/t2202-t619-rz-guide/">
+  <meta property="og:image" content="https://t2202.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CRA T2202 RZ Account &amp; CPA T619 Filing Guide | T2202Sheet">
+  <meta name="twitter:description" content="Understand CRA T2202 RZ vs RP program accounts, third-party CPA firm T619 transmitter rules, school type codes 1-5, and O/A/C summary codes.">
+  <meta name="twitter:image" content="https://t2202.deepfundai.com/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "CRA T2202 RZ Account & Third-Party CPA T619 Filing Guide",
+    "url": "https://t2202.deepfundai.com/t2202-t619-rz-guide/",
+    "image": "https://t2202.deepfundai.com/og-cover.jpg",
+    "description": "Reference guide for CRA T2202 RZ accounts, third-party CPA T619 transmitter records, school type codes, and O/A/C filing rules."
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b91c1c'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='monospace' font-weight='900' font-size='17' fill='%23fff'%3ET2202%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles-base.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark">T2202</span><span>T2202Sheet <span class="brand-sub">Local · CRA XML</span></span></a>
+      <div class="topbar-actions">
+        <span class="pill pill-ok pill-desktop">Zero SIN Upload · CSP connect-src none</span>
+        <a class="btn btn-primary" href="/">Open Workbench</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="seo-article card">
+      <h1>CRA <code>T2202</code> <code>RZ</code> Account vs. Third-Party CPA <code>T619</code> Transmitter Rules</h1>
+      <p>One of the most frequent causes of CRA Internet File Transfer rejections is confusing the institution's <strong>Information Returns (<code>RZ</code>)</strong> account with its Payroll (<code>RP</code>) account — or using naive validators that block accounting firms filing on behalf of client schools.</p>
+      <div class="seo-cta">
+        <a class="btn btn-primary" href="/?sample=cpa_mixed">Test Third-Party CPA T619 Sample</a>
+        <a class="btn" href="/t2202-xml-validator/">Read XML Validator Checklist</a>
+      </div>
+      <h2>1. Slip &amp; Summary Must Match <code>^\d{9}RZ\d{4}$</code> 100%</h2>
+      <p>Per CRA's official <code>T619_T2202.xsd</code> keyref constraint (<code>Slip_T2202BN_Not_Equal_Summary_BN</code>), every <code>&lt;T2202Slip&gt;/&lt;FilerAccountNumber&gt;</code> must exactly match <code>&lt;T2202Summary&gt;/&lt;FilerAccountNumber&gt;</code> and use the uppercase <code>RZ</code> program identifier. Submitting an <code>RP</code> payroll number causes an immediate CRA rejection.</p>
+      <h2>2. Third-Party CPA / Service Bureau <code>T619</code> Tolerance</h2>
+      <p>Inside <code>&lt;T619&gt;</code>, <code>&lt;TransmitterAccountNumber&gt;</code> (<code>&lt;bn15&gt;</code>, <code>&lt;bn9&gt;</code>, <code>&lt;trust&gt;</code>, or <code>&lt;nr4&gt;</code>) and/or <code>&lt;TransmitterRepID&gt;&lt;RepID&gt;</code> must match the credentials used to sign in to CRA IFT, Web Access Code (WAC), or Represent a Client — which legitimately differs from the client institution's <code>RZ</code> account when a CPA firm transmits the file. T2202Sheet flags this as an informative <strong>WARNING</strong> rather than a false blocking error.</p>
+      <h2>3. School Type Codes (1–5) &amp; Flying School Rule</h2>
+      <ul>
+        <li><code>1</code> University · <code>2</code> College · <code>3</code> Other post-secondary institution · <code>4</code> Certified by ESDC Minister · <code>5</code> Flying school or club.</li>
+        <li><code>&lt;FlyingSchoolClubCourseTypeCode&gt;</code> (1–6) is <strong>mandatory when School Type is 5</strong> and <strong>must be completely omitted</strong> for types 1–4.</li>
+      </ul>
+      <h2>Canadian Zero-Upload Compliance Suite</h2>
+      <p>Explore sibling browser-local tools: <a href="https://eft005.deepfundai.com/" rel="noopener">EFT005 Local</a> and <a href="https://roe.deepfundai.com/" rel="noopener">ROESheet Local</a>.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/">T2202Sheet Workbench</a>
+        <a href="/t2202-xml-validator/">T2202 XML Validator</a>
+        <a href="/csv-to-t2202-xml/">CSV to T2202 XML</a>
+        <a href="/offline-canada-t2202-privacy/">Offline Privacy Architecture</a>
+      </div>
+      <p>NOT affiliated with, endorsed by, or certified by the Canada Revenue Agency (CRA). Always validate final XML against the official CRA schema package before submitting via CRA IFT. Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
